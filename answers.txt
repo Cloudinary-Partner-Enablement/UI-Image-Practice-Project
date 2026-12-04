@@ -1,0 +1,24 @@
+# Meadowlane Image practice project (UI version): your answers.
+# Paste each answer after its label. Lines that start with # are ignored.
+# Run `node check.js` after each step to see what is still missing.
+
+# Step 3: the square card URL for the Trail tent (OUT-1001)
+card:
+
+# Step 4: the URL for the Daypack (OUT-1002) that uses your named transformation
+named:
+
+# Step 5: the URL for the Camp lantern (OUT-1003) with the name, then automatic format and quality
+optimized:
+
+# Step 6: three URLs for the Insulated bottle (OUT-1004), one for each width
+size-400:
+size-800:
+size-1200:
+
+# Step 7: the Fall Sale URL for the Trail tent (OUT-1001) with the logo and the badge
+sale:
+
+# Step 9: the error message from the broken URL, and your repaired URL
+cause:
+fixed:
